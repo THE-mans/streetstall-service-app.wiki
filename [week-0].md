@@ -1,3 +1,8 @@
+# ⛳ 그라운드 룰
+
+- 매주 일요일 회의를 통해서, 이전주차 회고 및 다음주차의 TODO 작성(issue-projects)
+
+
 # 📜기획서
 
 - [간식 뭐먹지?](https://github.com/KIMTHE/KNU-MAP1-20212-Team01) 프로젝트를 리팩토링 하는 프로젝트입니다.
