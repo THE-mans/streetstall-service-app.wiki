@@ -9,7 +9,7 @@
 
 - [간식 뭐먹지?](https://github.com/KIMTHE/KNU-MAP1-20212-Team01) 프로젝트를 리팩토링 하는 프로젝트입니다.
 
-    - android : jetpack 라이브러리 사용 및 ui 수정
+    - android : jetpack 라이브러리 사용 및 ui 수정, 구글 플레이스토어 출시 목표
 
     - backend : 기존 firebase 대신, java-springboot, oracle db, AWS cloud 로 구현
 
