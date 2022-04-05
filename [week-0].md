@@ -11,6 +11,8 @@
 
     - android : jetpack 라이브러리 사용 및 ui 수정
 
+    - backend : 기존 firebase 대신, java-springboot, oracle db, AWS cloud 로 구현
+
 
 
 # 📣 개발 룰
