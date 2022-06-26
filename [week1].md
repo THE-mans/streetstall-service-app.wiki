@@ -1,5 +1,5 @@
 - [1주차 2022.5.23~2022.5.29]
-
+- 이후의 주차는 [project todo](https://github.com/THE-mans/streetstall-service-app/projects?type=beta)참고
 
 # 📜명세서
 
