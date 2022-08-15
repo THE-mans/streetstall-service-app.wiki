@@ -1,1 +1,2 @@
-- [drawable-v24 란?](https://woovictory.github.io/2020/06/12/Android-Drawable/)
+- [drawable-v24](https://woovictory.github.io/2020/06/12/Android-Drawable/)
+- [kakao login api](https://developers.kakao.com/docs/latest/ko/kakaologin/common)
