@@ -1,1 +1,1 @@
-- (drawable-24 란?)[https://woovictory.github.io/2020/06/12/Android-Drawable/]
+- [drawable-v24 란?](https://woovictory.github.io/2020/06/12/Android-Drawable/)
