@@ -1,5 +1,3 @@
-- [0주차 2022.4] 프로젝트를 본격 시작하기 전, 규칙 정리 
-
 # ⛳ 그라운드 룰
 
 - 매주 일요일 회의를 통해서, 이전주차 회고 및 다음주차의 TODO 작성(issue-projects)
@@ -13,6 +11,14 @@
 
     - backend : 기존 firebase 대신, java-springboot, oracle db, AWS cloud 로 구현
 
+
+# 📜명세서
+
+- [API 명세서](https://potent-stop-a1b.notion.site/API-02783d52422b474d9f04d0932696892c) 
+
+- [DB 명세서](https://potent-stop-a1b.notion.site/DB-aa29e29dad55482fb12d0192140558db)
+
+- [UI 명세서](https://www.figma.com/file/YPFSQZ3HyuWapsYdnohItl/street-stall-service?node-id=0%3A1)
 
 
 # 📣 개발 룰
