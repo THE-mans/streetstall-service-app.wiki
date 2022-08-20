@@ -7,4 +7,5 @@
     - [JWT](https://potent-stop-a1b.notion.site/JWT-85a107dc49c94b05a6aa8736730b4f2c)
 
 - 동작 흐름
+
 ![image](https://user-images.githubusercontent.com/66519915/185758198-d5ec3506-ded7-4f50-a1d2-2e2dd94f9e2d.png)
