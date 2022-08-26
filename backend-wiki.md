@@ -9,3 +9,6 @@
 - 동작 흐름
 
 ![image](https://user-images.githubusercontent.com/66519915/185758198-d5ec3506-ded7-4f50-a1d2-2e2dd94f9e2d.png)
+
+- 프로젝트 로그인 흐름
+![image](https://user-images.githubusercontent.com/66519915/186954409-ee8b7290-c2f7-4a7a-9913-ee79c241f40f.png)
