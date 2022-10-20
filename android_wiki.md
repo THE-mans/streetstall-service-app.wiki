@@ -12,3 +12,4 @@
 
 - TODO
     - [clean architecture](https://developer.android.com/topic/architecture#recommended-app-arch)
+        - [example](https://youngest-programming.tistory.com/484)
