@@ -1,0 +1,4 @@
+- 카카오 로그인 에러 
+    - Calling startActivity() from outside of an Activity context requires the FLAG_ACTIVITY_NEW_TASK flag. Is this really what you want?
+    - 카카오 로그인 실행은 암시적 intent로 외부 애플리케이션인 카카오톡을 수행하는 것임
+    - viewmodel 보다는 fragment에 구현하는게 적합함
