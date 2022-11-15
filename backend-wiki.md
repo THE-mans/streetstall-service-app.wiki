@@ -29,5 +29,8 @@
 단일 entity가 아닌 List로 받는 객체의 경우, null이 아닌 Empty List가 내려온다. 그래서 프로젝트를 진행하면서 if(객체==null) 값으로 DB에 값이 없으면 처리하도록 작성하였지만 에러가 표시되었다. 그래서 이를 해결하기 위해 JpaRepository에 findBy 리턴 값을 Optional로 바꾸고 null값이 아닌 .isEmpty를 이용해서 값이 비었는지를 확인하여 해결하였다.  
 [JPA null 처리 참고](https://duooo-story.tistory.com/48)
 
-
+***  
+- JPA Update  
+JPA Update를 할 때는 새로 생성할 때 처럼 똑같이 .save()가 사용되지만 JPA가 Insert와 Update를 구문하여 실행한다.  
+[JPA Update 참고](https://brunch.co.kr/@anonymdevoo/37)
 
